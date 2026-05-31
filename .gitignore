@@ -1,0 +1,15 @@
+# Raw data — too large for GitHub
+data/raw/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS
+.DS_Store
